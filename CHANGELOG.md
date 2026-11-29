@@ -2,6 +2,17 @@
 
 Drive Studio is available on the [Chrome Web Store](https://chromewebstore.google.com/detail/drive-studio/jkdkipflekoipmflbpnbihfbenjplnpo). Chrome installs new versions on its own, usually within a few hours of their release.
 
+## 1.3.0 — December 2026
+
+- **Make the home page your own.** In **Settings**, choose the corners of the cards and a background image, with a cover that keeps the text readable. A logo image can take the place of the symbol and the name at the top.
+- **Colors for categories and for items.** In **Settings → Cards**, give each group its own background, border, text color, border width, and transparency, so categories and items are easy to tell apart. A warning shows when the text would be hard to read, and **Use the theme colors** undoes your choices. By default, category cards now have a light tint of their color.
+- **A quieter top bar.** Help, Settings, and Notifications are icons in the right corner. The sync button shows only when there's something to do: no account connected, an error, a choice to make, or changes waiting while automatic sync is off. You can still sync from Ctrl+K and from Settings.
+- **A clearer first sync.** When this computer and Drive both have an organization, the three choices are now the same size. Team pages are counted on their own ("3 team pages"), instead of showing as pages with no categories.
+- **No more jumping.** The page no longer shifts sideways when the scrollbar appears.
+- **A new footer.** It now shows © Juliano Oliveira, a link to datacg.net/drivestudio, and the version.
+
+Like your other settings, the logo and the background image follow your sync to every computer. They are converted to WebP and kept small (up to 100 KB for the logo and 400 KB for the background), so syncing stays quick.
+
 ## 1.2.0 — December 2026
 
 - **A real ⋯ menu on every card.** On the home page, the ⋯ of an item opens its actions: Open, Edit, Messages, Move or copy, Select, Hide, and Remove from category. On a category: Open, Open all items, Edit, New subcategory, Move up or down, Sort, and Delete. Use the arrow keys to move through it and Esc to close it.
