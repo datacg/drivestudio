@@ -2,6 +2,18 @@
 
 Drive Studio is available on the [Chrome Web Store](https://chromewebstore.google.com/detail/drive-studio/jkdkipflekoipmflbpnbihfbenjplnpo). Chrome installs new versions on its own, usually within a few hours of their release.
 
+## 1.2.0 — December 2026
+
+- **A real ⋯ menu on every card.** On the home page, the ⋯ of an item opens its actions: Open, Edit, Messages, Move or copy, Select, Hide, and Remove from category. On a category: Open, Open all items, Edit, New subcategory, Move up or down, Sort, and Delete. Use the arrow keys to move through it and Esc to close it.
+- **Select several items at once.** Ctrl+click item cards, or Shift+click for a range. The bar at the bottom moves or copies them all, changes their status, priority, due date, or responsible person in one step, hides them, or removes them from their categories, with **Undo**. Esc clears the selection.
+- **Commands on Ctrl+K.** Type to go to a category, open an item, switch pages, or run an action such as New category or Calendar. Press **/** to jump to the search box.
+- **Assigned to me.** One click shows only the items you're responsible for, on the home page and in the Drive panel.
+- **Due date reminders.** Once a day, from 8 a.m., a browser notice lists your items that are due today or overdue. Click it to open the calendar. Turn it off in **Settings**.
+- **Open all.** Open every item of a category in its own tab. With more than 12 items, Drive Studio asks first.
+- **Sort.** Sort a category from A to Z, from Z to A, or by due date, with **Undo**.
+- **Less clutter.** The filters fold behind a **Filters** button that shows how many are on. Export and Print are in the view's ⋯ menu. In the Drive panel, the page name is now a menu to switch pages, open My pages or sharing, or go to the home page. The top of the panel keeps only the bell and the collapse button.
+- **Polish.** Corners, spacing, and the action buttons now follow the same design rules as Start Studio. Badges and tags are easier to tap, and the status and priority colors have better contrast.
+
 ## 1.1.0 — November 2026
 
 - **A cleaner title inside a category.** On the home page, the category's name is now the page title. The path from your page (⌂ My page › Work) and a summary such as "2 subcategories · 5 items" are on the line below it. Click a level of the path to go back to it, or drop cards on it. The page's welcome text stays on the overview, so your items start higher on the screen.
