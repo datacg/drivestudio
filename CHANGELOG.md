@@ -2,6 +2,25 @@
 
 Drive Studio is available on the [Chrome Web Store](https://chromewebstore.google.com/detail/drive-studio/jkdkipflekoipmflbpnbihfbenjplnpo). Chrome installs new versions on its own, usually within a few hours of their release.
 
+## 1.5.0 — December 2026
+
+- **Follow an item.** On a team page, anyone can follow any item with **Follow**, in the card’s ⋯ or in the item’s window. Whoever assigns an item to someone else, or hands it over, follows it from then on, and the people who already followed it keep following.
+- **Know when something changes.** When someone changes the status, priority, due date, or person responsible of an item you follow, or writes a message on it, you get a notice at the bell and in the browser.
+- **Followed by me.** Next to **Assigned to me**, one click shows what you follow that isn’t done yet. Each card shows how many people follow it.
+- **Group by type.** Inside a category, the view’s ⋯ menu can group the cards by type: categories first, then folders, documents, spreadsheets, links and so on, each under its own title.
+
+## 1.4.0 — December 2026
+
+- **One grid and one New button.** Inside a category, its categories and items now share one grid, and **+ New** creates anything from one menu: a category, a document, spreadsheet, presentation or form, a link, or a file from your Drive.
+- **Just categories.** There are no more "subcategories": a category can hold other categories at any level, and they're all called categories.
+- **File types at a glance.** Files and links show their type with icons like the ones in Drive. When an item has a symbol of its own or a site icon, a small type badge sits on its corner. Categories have no badge, so you can always tell them apart.
+- **Filter by type.** In **Filters**, **Type** shows only categories, only one kind of file (documents, spreadsheets, PDFs and more), or only links.
+- **A map of your page.** The new **Map** view shows your page as a tree, with lines from each category to what it holds. Open and close categories, go to one by its name, or open a file or link from there. Search and filters work in the map too.
+- **Easier to find your way back.** The path above a category's title now has buttons, as in Start Studio.
+- **See your changes as you make them.** In **Settings**, card corners and the number of cards per row change on sliders, and every change to the look and the cards shows on the page right away. Settings opens beside the page so you can watch it. **Cancel** puts everything back.
+- **Sync always within reach.** When everything is synced, a small cloud icon next to Help shows it. Click it to sync now, change automatic sync, or disconnect the account.
+- **A new footer name.** The footer now says DATACG Drive Studio.
+
 ## 1.3.0 — December 2026
 
 - **Make the home page your own.** In **Settings**, choose the corners of the cards and a background image, with a cover that keeps the text readable. A logo image can take the place of the symbol and the name at the top.
