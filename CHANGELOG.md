@@ -2,6 +2,21 @@
 
 Drive Studio is available on the [Chrome Web Store](https://chromewebstore.google.com/detail/drive-studio/jkdkipflekoipmflbpnbihfbenjplnpo). Chrome installs new versions on its own, usually within a few hours of their release.
 
+## 1.6.0 — December 2026
+
+- **Organize the cards your way.** The new **Organize** button, next to **Filters**, groups the cards (categories first, by type, or all together) and sorts them (manual, A to Z, Z to A, by due date, or last added). Sorting changes only your view.
+- **Free order.** In manual order, drag any card anywhere, even a file before a category. On a team page, everyone sees the same order.
+- **Files and links on the page itself.** **+ New** on a page now creates documents and links and adds files from Drive, not only categories.
+- **Page conversation.** On a team page, a board for the whole team, next to the conversation of each item. Write **@name** to let someone know. Everyone with access to the page can read it, and messages arrive with the sync, in a few seconds.
+- **Choose your notices.** **Settings → Notifications** lists each kind of notice: messages and mentions, items assigned to you, changes to what you follow, the page conversation, and due dates. You get a notice when someone makes you responsible for an item.
+- **Let them know by email.** When you make someone responsible for an item, Gmail can open with a message for them, ready to send.
+- **Names, not addresses.** Choose your name in **Settings → Account and brand**, now the first tab, or keep your Google account's. Conversations, mentions and the person responsible show names, and **@Ana** or **@Ana Souza** mentions Ana.
+- **Sharing made clearer.** **Share** (or **People**, on a team page) now sits at the top of the page. It shows how each person gets the page and has a link you can send another way. In Drive's **Shared with me**, the panel lists the team pages on screen, marks the ones you already have and adds the others with one click. Each page's file keeps the page's name.
+- **Filters you can always see.** When a filter is on, including **Assigned to me** and **Followed by me**, a strip under the toolbar names each one. Click ✕ on a filter to remove it, or **Clear filters** to remove them all. An empty result says why and offers the way back.
+- **Settings in the order you need them.** Four tabs instead of six: **Account and brand** (your name, language, sync, and the Studio's name and logo), **Notifications**, **Appearance** and **Cards**. **Restore defaults** keeps your name.
+- **Easier to get around in Drive.** The panel has a **Home** button, and every section has a **Back** button with the page's name.
+- **Ready for what comes next.** Drive Studio now records the version of its files. An older version that finds a newer file only reads it, so nothing is lost while a computer waits for its update.
+
 ## 1.5.0 — December 2026
 
 - **Follow an item.** On a team page, anyone can follow any item with **Follow**, in the card’s ⋯ or in the item’s window. Whoever assigns an item to someone else, or hands it over, follows it from then on, and the people who already followed it keep following.
